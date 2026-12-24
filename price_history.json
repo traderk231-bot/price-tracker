@@ -793,6 +793,10 @@
     {
       "date": "2026-12-23",
       "price": 9.97
+    },
+    {
+      "date": "2026-12-24",
+      "price": 9.97
     }
   ],
   "barebells_cookies_caramel_amazon": [
@@ -1195,6 +1199,10 @@
     {
       "date": "2026-12-23",
       "price": 43.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 40.99
     }
   ],
   "cetaphil_calendula_lotion_400ml_amazon": [
@@ -1601,6 +1609,10 @@
     {
       "date": "2026-12-23",
       "price": 13.44
+    },
+    {
+      "date": "2026-12-24",
+      "price": 13.44
     }
   ],
   "cetaphil_shea_butter_lotion_400ml_amazon": [
@@ -2006,6 +2018,10 @@
     },
     {
       "date": "2026-12-23",
+      "price": 13.44
+    },
+    {
+      "date": "2026-12-24",
       "price": 13.44
     }
   ]
